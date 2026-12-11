@@ -1,0 +1,6 @@
+{
+  "name": "USAirTickets",
+  "description": "USAirTickets provides independent phone-based flight and travel assistance, helping travelers discuss flight options, itinerary details, and general travel questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 44" width="220" height="44" role="img" aria-label="USAirTickets logo">
+  <rect x="2" y="4" width="36" height="36" rx="8" fill="#08162D" />
+  <path d="M29.4 13.6c-.7-.7-2-.4-3.3.5l-4.5 3.1-9.2-2.6-1.8 1.5 7 3.8-4.1 3-2.9-.5-1.3 1.1 3.1 2.2 2.2 3.1 1.1-1.3-.5-2.9 3-4.1 3.8 7 1.5-1.8-2.6-9.2 3.1-4.5c.9-1.3 1.2-2.6.5-3.3z" fill="#D4A24C" />
+  <text x="48" y="29" font-family="Plus Jakarta Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.02em" fill="#08162D">USAir<tspan fill="#154694">Tickets</tspan></text>
+</svg>
